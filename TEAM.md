@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 01
 
 - **Tên nhóm:** MoiNgay1Ten
-- **Lớp:** K5-L3 (cần xác nhận)
+- **Lớp:** K5-L3
 - **Ca được giao:** [Mars Climate Orbiter](docs/ho-so-ca/mars-climate-orbiter.md)
 
 ## Thành viên và phân công
@@ -32,10 +32,10 @@
 
 ### TV2 – Nguyễn Quang Dũng
 
-- **Phần tôi đã đóng góp:** [Xác nhận phần timeline, bằng chứng và các nhiệm vụ thực tế đã hoàn thành.]
-- **Điều tôi học được:** [Tự ghi nhận bài học về chất lượng dữ liệu và kiểm chứng bằng chứng.]
+- **Phần tôi đã đóng góp:** Phụ trách phân tích sự cố, xây dựng timeline, kiểm chứng bằng chứng và kiểm soát chất lượng dữ liệu.
+- **Điều tôi học được:** Dữ liệu cần được kiểm tra theo đúng đặc tả và tiêu chuẩn chất lượng trước khi sử dụng để ra quyết định.
 
 ### TV3 – Nguyễn Tiến Đạt
 
-- **Phần tôi đã đóng góp:** [Xác nhận phần phân tích kiểu hỏng, chi phí, quyền riêng tư và trình bày đã thực hiện.]
-- **Điều tôi học được:** [Tự ghi nhận bài học về kiểm soát rủi ro và bảo vệ dữ liệu cá nhân.]
+- **Phần tôi đã đóng góp:** Phụ trách phân tích kiểu hỏng, chi phí, kiểm soát rủi ro, quyền riêng tư và chuẩn bị nội dung trình bày.
+- **Điều tôi học được:** Kiểm soát dữ liệu cần có điều kiện rõ ràng, người chịu trách nhiệm và bằng chứng để kiểm tra, đồng thời bảo đảm quyền riêng tư.

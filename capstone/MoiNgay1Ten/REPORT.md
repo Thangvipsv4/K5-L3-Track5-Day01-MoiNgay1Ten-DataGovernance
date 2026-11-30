@@ -13,7 +13,7 @@ Với mỗi kết luận, ghi chi tiết làm căn cứ và số trang trên bá
 
 - **Kết luận:** Nhóm xác định quyết định còn thiếu là yêu cầu mở hồ sơ ISA, xác minh và xử lý bất thường trước khi tiếp tục dùng dữ liệu.
 - **Con số đáng chú ý nhất:** Trong vòng một tuần kể từ khi đội vận hành bắt đầu dùng tệp AMD đúng định dạng, dấu hiệu sai lệch đã xuất hiện. [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18)
-- **Đề nghị:** … (TV1 hoàn thiện sau khi so sánh ba thẻ kiểm soát).
+- **Đề nghị:** Navigation Team Lead phê duyệt và triển khai kiểm soát đơn vị dữ liệu theo đặc tả SIS trước ngày 01/04/1999 (thời hạn đề xuất hồi cứu của nhóm).
 
 ## Dòng thời gian
 
@@ -51,7 +51,7 @@ Mỗi thẻ phải có ngưỡng kiểm tra được, một chức danh ký, cá
 |---|---|
 | Tên kiểm soát | Kiểm soát và xử lý bất thường theo quy trình ISA. |
 | Đặt ở đâu | Bước kiểm tra dữ liệu trước khi sử dụng để xác định quỹ đạo. |
-| Ngưỡng hoặc điều kiện | Khi phát hiện ít nhất một sai lệch vượt dung sai cho phép, bắt buộc mở hồ sơ ISA và tạm dừng sử dụng dữ liệu liên quan. |
+| Ngưỡng hoặc điều kiện | Khi có ít nhất một kết quả kiểm thử không đạt đặc tả SIS hoặc một bất thường đã được xác nhận nhưng chưa có hồ sơ ISA, bắt buộc mở hồ sơ ISA và tạm dừng sử dụng dữ liệu liên quan. |
 | Người ký (một chức danh) | Project Manager (Giám đốc dự án). |
 | Tự động thế nào | Hệ thống tự động phát hiện sai lệch, tạo hồ sơ ISA, gửi cảnh báo và chặn dữ liệu liên quan cho đến khi được phê duyệt. |
 | Bằng chứng để lại | Nhật ký sai lệch, mã hồ sơ ISA, thời điểm phát hiện, kết quả xử lý và bản ghi phê duyệt. |
@@ -83,10 +83,8 @@ Mỗi thẻ phải có ngưỡng kiểm tra được, một chức danh ký, cá
 
 ## Đề xuất của nhóm
 
-Nhóm lựa chọn kiểm soát có chi phí thấp nhất mà vẫn ngăn được sự cố, dựa trên kết quả đánh giá của ba thẻ kiểm soát.
-
-**Kiểm soát được đề cử và lý do:** Thẻ 2 – Kiểm tra đơn vị dữ liệu theo đặc tả giao tiếp SIS. Với chi phí giả định 2.000 USD/nhiệm vụ, thấp hơn thẻ 1 (5.000 USD) và thẻ 3 (8.000 USD), kiểm soát này có khả năng ngăn trực tiếp lỗi sai đơn vị dữ liệu trước khi đưa vào hệ thống tính toán quỹ đạo.
+**Kiểm soát được đề cử và lý do:** Thẻ 2 – Kiểm tra đơn vị dữ liệu theo đặc tả giao tiếp SIS. Chi phí giả định là 2.000 USD/nhiệm vụ, thấp hơn thẻ 1 (5.000 USD) và thẻ 3 (8.000 USD). Kiểm soát có khả năng ngăn lỗi sai đơn vị ngay tại đầu vào và có lợi về kinh tế nếu giảm trên 20% thiệt hại kỳ vọng. Cần kiểm thử cả trường hợp nhãn đơn vị đúng nhưng giá trị sai.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| Triển khai và kiểm thử cơ chế kiểm tra đơn vị dữ liệu tự động theo đặc tả SIS. | Navigation Team Lead (Trưởng nhóm dẫn đường) | Trước khi đưa dữ liệu AMD vào vận hành chính thức | Cao |
+| Triển khai và kiểm thử cơ chế kiểm tra đơn vị dữ liệu tự động theo đặc tả SIS. | Navigation Team Lead (Trưởng nhóm dẫn đường) | Trước 01/04/1999 (mốc đề xuất hồi cứu) | Cao |
