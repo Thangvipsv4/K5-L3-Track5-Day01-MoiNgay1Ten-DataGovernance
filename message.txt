@@ -1,0 +1,49 @@
+# Bàn giao TV3 trên nhánh dat
+
+A6 và A7 của TV3 đã được chuyển vào hai hàng tương ứng trong `capstone/MoiNgay1Ten/REPORT.md`. Phần cuối `draft.md` có ghi chú rà chéo thẻ 2, điểm cần làm rõ của thẻ 3 và phiếu nhắc trình bày 2 phút. Cam kết nhóm đã có nội dung ở cả năm mục.
+
+| Người nhận | Việc tiếp theo | Khi nào bàn giao lại |
+|---|---|---|
+| TV1 | Rà thẻ 3 với TV3 và thử tính lại ngưỡng 1% từ cùng hai kết quả. Đối chiếu A6–A7 với nguồn và đề xuất cuối với phiếu trình bày. | Khi hai cột bản đồ đã được rà chéo và A1–A3 có nội dung, tổng hợp rồi chạy `L.check_submission("capstone/MoiNgay1Ten")`. |
+| TV2 | Hoàn thiện A1–A3 và cột doanh thu. Với thẻ 2, chỉ rõ kết quả mong đợi và bản ghi kiểm tra cho trường hợp nhãn đúng nhưng giá trị sai. | Gửi cột doanh thu cho TV3 rà và nhận lại cột chuyến đi để đối chiếu với hồ sơ CaseCo. |
+| TV3 | Tự hoàn thiện cột chuyến đi, dẫn căn cứ cho quyền dùng và mục đích. Chỉ rõ hồ sơ nào xác nhận quyền đã cấp, điểm nào còn cần phê duyệt. Cùng TV1 chốt đại lượng và mẫu số ở thẻ 3. | Sau khi rà cột doanh thu và quyền riêng tư, xác nhận với TV1. Dùng phiếu nhắc để trình bày và tự nộp phiếu ra lớp. |
+
+## Kế hoạch 4 Checkpoint cho nhóm 3 thành viên
+
+**TV1** giữ tiến độ, tổng hợp và ký nộp. **TV2** phụ trách chất lượng dữ liệu, bằng chứng và rủi ro AI. **TV3** phụ trách quyền riêng tư và trình bày. Nhóm phân tích **một ca thật được giao** cho bài lab và dùng **CaseCo** cho Capstone. Notebook CaseCo là phần mở rộng tự chọn, không tính điểm.
+
+Mốc giờ tính từ đầu buổi học. Thời lượng chuẩn bị trước buổi và hoàn thiện sau buổi là ước tính cho nhóm.
+
+| Checkpoint và thời gian | TV1 | TV2 | TV3 | Thứ tự, bàn giao và điều kiện hoàn thành |
+|---|---|---|---|---|
+| **CP1 · Chuẩn bị và nghiên cứu**<br>20–25 phút trước buổi và **0:00–1:10** trên lớp | Đọc `README.md`, `AGENTS.md`, mẫu báo cáo và quy cách nộp. Điều phối đối chiếu Vòng 1 về governance và management. | Đọc Rubric, chuẩn bị cách ghi nguồn theo tệp, ngày, dòng hoặc trang. Điều phối đối chiếu dòng RACI ở Vòng 2. | Đọc hồ sơ CaseCo, handout Capstone và hai trích luật 08–09. Điều phối ghép kết quả Vòng 3. | **Đọc song song → làm Vòng 1 và Vòng 2 theo hướng dẫn → Vòng 3 mỗi người đọc một ca rồi ghép.** Đầu ra là ghi chú ba vòng, bảng Vòng 3 có bằng chứng cho từng ca và quy ước ghi nguồn chung. Nhóm sẵn sàng nhận ca sau giờ nghỉ **1:10–1:20**. |
+| **CP2 · Phân tích sự cố**<br>**1:20–1:40** · 20 phút | Xác nhận ca được giao. Viết **A4–A5** về quyết định, vai trò, chức danh và lý do. Gửi dự thảo A4 cho TV3 và chủ trì chốt Phần A. | Viết **A1–A3 và timeline**. Gửi mốc và nguồn ngay khi tìm được cho TV1, TV3. Tính độ trễ phát hiện khi hồ sơ có đủ mốc. | Viết **A6–A7**. Phân loại chi phí ngay từ đầu, rồi dùng mốc của TV2 và dự thảo A4 của TV1 để hoàn thiện kiểu hỏng và dấu hiệu nhận biết. | **5 phút** nhận ca và mở nguồn, **12 phút** phân tích song song, **3 phút** ghép. Đầu ra là Phần A đủ 7 mục và timeline từ khi lỗi bắt đầu đến khi phát hiện, xử lý. Trước CP3, cả nhóm thống nhất **một quyết định cụ thể, một chức danh có lý do và bằng chứng truy được**. Ghi rõ mốc hoặc khoản chi phí chưa đủ dữ kiện. |
+| **CP3 · Thiết kế kiểm soát, trình bày và Capstone**<br>**1:40–2:45** · 65 phút | Viết **thẻ 1**, rà thẻ 3. Chuẩn bị phần quyết định và chức danh trên A1. Ở Capstone, lấy ý kiến hai bạn để ghi cam kết, đối chiếu thuật ngữ Luật Dữ liệu và ghép bản đồ. | Viết **thẻ 2**, rà thẻ 1. Chuẩn bị timeline và căn cứ cho phần trình bày. Ở Capstone, soạn cột **doanh thu theo kênh**, rồi rà cột chuyến đi. | Viết **thẻ 3**, rà thẻ 2. Trình bày **2 phút**. Ở Capstone, soạn cột **dữ liệu chuyến đi** và vai trò theo Luật 91/2025, rồi rà cột doanh thu. | **1:40–1:55:** thống nhất ba ý tưởng từ Phần A, viết song song, rà chéo và chốt đề cử. **1:55–2:10:** trình bày trên A1 và bình chọn kiểm soát rẻ nhất vẫn chặn được sự cố. Nếu trùng ca, nêu điểm khác. **2:10–2:45:** chia vai 5 phút, thống nhất cam kết 10 phút, làm và rà hai cột bản đồ 20 phút. Chuyển CP4 khi **3/3 thẻ đạt**, đã trình bày và có bản nháp cam kết, bản đồ hai bảng. |
+| **CP4 · Review, nghiệm thu và nộp bài**<br>**2:45–3:00** trên lớp và **25–35 phút** hoàn thiện trước hạn nộp | Nộp phiếu cá nhân. Ghép `REPORT.md`, viết tóm tắt lãnh đạo sau cùng. Nhận xác nhận của TV2 và TV3, kiểm đủ tệp rồi ký nộp. | Nộp phiếu cá nhân. Tự chấm 7 mục Rubric, rà nguồn và phép so của ba thẻ. Gửi TV1 lỗi cần sửa và xác nhận bản cuối. | Nộp phiếu cá nhân. Rà cam kết, bản đồ và quyền riêng tư. Đối chiếu đề xuất cuối với lập luận đã trình bày, rồi xác nhận với TV1. | **Mỗi người có 7 phút làm phiếu riêng** trong phần chốt buổi. Sau buổi, TV1 ghép báo cáo trong khi TV2 và TV3 rà phần mình. Cả ba tự điền `INDIVIDUAL` trong `TEAM.md`. TV1 chỉ nộp khi các mục bên dưới đã đạt và trình kiểm tra báo **“Sẵn sàng nộp”**. |
+
+## Checklist nghiệm thu
+
+**Bài nhóm — 100 điểm** · [Rubric của nhóm](Rubric.md)
+
+| Tiêu chí | Đạt khi |
+|---|---|
+| **Quyết định bị thiếu · 20** | A4 nêu một quyết định cụ thể trong chuỗi **lỗi tồn tại → có người thấy → quyết định chính thức**. Nếu tự chấm mục này bằng 0, cả nhóm mở lại A4 trước khi nộp. |
+| **Bằng chứng · 15** | Mỗi kết luận trỏ đến chi tiết có ngày hoặc nguồn truy được. Mỗi bằng chứng chỉ tính điểm cho một tiêu chí. |
+| **Vai trò · 15** | A5 chọn đúng vai trò, ghi **một chức danh** và giải thích vì sao chức danh đó có quyền quyết định. |
+| **Kiểu hỏng · 10** | A6 có kiểu hỏng và dấu hiệu đo được từ trước, hoặc giải thích vì sao ca không khớp gọn với năm kiểu. |
+| **Chi phí · 10** | A7 xét đủ thiệt hại trực tiếp, chi phí làm lại và cơ hội bị lỡ. Ước đoán có khoảng và giả định. Khoản cơ hội bị lỡ chỉ ghi khi có số liệu. |
+| **Thẻ kiểm soát · 20** | Cả ba thẻ có tên, vị trí đặt và đủ **ngưỡng kiểm tra được, một người ký bằng chức danh, cách chạy tự động, bằng chứng để lại**. |
+| **Đáng làm không · 10** | Mỗi thẻ so **chi phí mỗi lần × số lần chạy** với **xác suất × thiệt hại** trên cùng kỳ và đơn vị, kèm giả định. Nhóm giải thích vì sao phương án đề cử rẻ nhất trong số các phương án chặn được sự cố. |
+
+**Bộ nộp và phiếu cá nhân**
+
+- [ ] **`REPORT.md`** có thông tin nhóm và ca, tóm tắt lãnh đạo tối đa 3 câu, timeline và độ trễ phát hiện, Phần A, ba thẻ Phần B, đề xuất kèm chức danh chủ trì, hạn và ưu tiên.
+- [ ] **`cam-ket-nhom.md`** có thành viên và vai, mục tiêu một câu, cách xử lý bất đồng và người chốt, lịch hằng tuần, nơi lưu và người giữ.
+- [ ] **`ban-do-vai-tro.md`** có đủ hai bảng **doanh thu theo kênh** và **dữ liệu chuyến đi**, bốn vai trò, đối chiếu Luật Dữ liệu, vai trò theo Luật 91/2025 ở bảng chuyến đi, quyền dùng và mục đích, chuẩn chất lượng, người sửa và người ký. Owner là một chức danh. Data Engineering không là owner. Hành khách là chủ thể dữ liệu. Dòng cuối có ít nhất một câu hỏi còn mở.
+- [ ] **`TEAM.md`** ở gốc repo có đủ ba dòng phân công và ba mục `INDIVIDUAL`. Giữ dữ liệu cá nhân thật ra khỏi phần phân tích, notebook và prompt.
+- [ ] **TV1 kiểm tra nơi nộp.** Tên repo theo mẫu `K5-L3-Track5-DAY01-TenNhom-DataGovernance`. Ba tệp bài nhóm nằm trong `capstone/<ten-nhom>/` hoặc nơi giảng viên chỉ định. `L.check_submission(...)` kiểm tra đủ ba tệp và dấu `…` trong báo cáo. Nhóm dùng Rubric để nghiệm thu nội dung.
+- [ ] **Mỗi người nộp phiếu ra lớp riêng.** Để đạt **2/2**, nêu một quyết định cụ thể, một chức danh nghiệp vụ nên giữ quyết định đó và một câu lý do.
+
+**Luồng bàn giao:** CP1 đọc song song → CP2 **TV2 gửi mốc và nguồn cho TV1, TV3** → cả nhóm chốt Phần A → CP3 **mỗi người viết một thẻ, cả nhóm rà chéo**, rồi chia hai cột Capstone → CP4 **TV2 xác nhận Rubric, TV3 xác nhận Capstone, TV1 chốt bộ nộp**.
+
+Các vai kiêm nhiệm và thời lượng ngoài buổi là đề xuất cho nhóm ba người.
