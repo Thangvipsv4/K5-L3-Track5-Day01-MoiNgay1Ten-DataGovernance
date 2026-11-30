@@ -25,7 +25,9 @@ A7:
   - Công việc điều tra và khuyến nghị: NASA, tr. 15–18.
   - Không đủ dữ kiện để tính tiền: báo cáo NASA không cung cấp đơn giá, số giờ nhân sự hoặc bảng chi phí.
 
-## Ghi chú TV3 để bàn giao
+## Ghi chú TV3 trước khi rà chéo (bản nháp lịch sử)
+
+Xem kết quả hiện tại trong [báo cáo nhóm](capstone/MoiNgay1Ten/REPORT.md) và [ghi chú bàn giao](message.txt).
 
 - **Rà thẻ 2.** Thẻ có điều kiện chặn, một chức danh ký, bước kiểm tự động và nhật ký theo mã tệp. Câu hỏi gửi TV2 khi rà chéo là “Nếu nhãn đúng nhưng giá trị sai, kết quả nào từ bộ dữ liệu thử chuẩn khiến hệ thống chặn tệp, và trong log nào mình thấy được kết quả đó?”
 - **Rà thẻ 3.** Thẻ đã ghi một chức danh ký, cơ chế tự động và bằng chứng lưu. Để hai người tính lại được cùng một kết quả, nhóm cần thống nhất đại lượng đem so và giá trị làm mẫu số cho ngưỡng 1%.

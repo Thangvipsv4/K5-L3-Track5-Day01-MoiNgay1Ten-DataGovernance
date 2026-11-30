@@ -1,12 +1,12 @@
-# Bàn giao TV3 trên nhánh dat
+# Bàn giao sau khi rà chéo
 
-A6 và A7 của TV3 đã được chuyển vào hai hàng tương ứng trong `capstone/MoiNgay1Ten/REPORT.md`. Phần cuối `draft.md` có ghi chú rà chéo thẻ 2, điểm cần làm rõ của thẻ 3 và phiếu nhắc trình bày 2 phút. Cam kết nhóm đã có nội dung ở cả năm mục.
+Báo cáo có A1–A7, ba thẻ kiểm soát và đề xuất của nhóm. Hai cột bản đồ đã được đối chiếu với hồ sơ CaseCo về người dùng, quyền sử dụng và quy tắc chất lượng. Cam kết nhóm có nội dung ở cả năm mục.
 
 | Người nhận | Việc tiếp theo | Khi nào bàn giao lại |
 |---|---|---|
-| TV1 | Rà thẻ 3 với TV3 và thử tính lại ngưỡng 1% từ cùng hai kết quả. Đối chiếu A6–A7 với nguồn và đề xuất cuối với phiếu trình bày. | Khi hai cột bản đồ đã được rà chéo và A1–A3 có nội dung, tổng hợp rồi chạy `L.check_submission("capstone/MoiNgay1Ten")`. |
-| TV2 | Hoàn thiện A1–A3 và cột doanh thu. Với thẻ 2, chỉ rõ kết quả mong đợi và bản ghi kiểm tra cho trường hợp nhãn đúng nhưng giá trị sai. | Gửi cột doanh thu cho TV3 rà và nhận lại cột chuyến đi để đối chiếu với hồ sơ CaseCo. |
-| TV3 | Tự hoàn thiện cột chuyến đi, dẫn căn cứ cho quyền dùng và mục đích. Chỉ rõ hồ sơ nào xác nhận quyền đã cấp, điểm nào còn cần phê duyệt. Cùng TV1 chốt đại lượng và mẫu số ở thẻ 3. | Sau khi rà cột doanh thu và quyền riêng tư, xác nhận với TV1. Dùng phiếu nhắc để trình bày và tự nộp phiếu ra lớp. |
+| TV1 | Duyệt bản cuối và xác nhận các đề xuất với nhóm. | Nộp bộ ba tệp theo hướng dẫn của lớp sau khi nhóm xác nhận. |
+| TV2 | Đối chiếu nguồn A1–A3 và ví dụ nghiệm thu thẻ 2 trước khi ký nhận. | Xác nhận với TV1. |
+| TV3 | Khi trình bày, dùng công thức và ví dụ của thẻ 3 trong báo cáo cuối. Xác nhận phạm vi dùng dữ liệu chuyến đi với TV1. | Trình bày và tự nộp phiếu ra lớp. |
 
 ## Kế hoạch 4 Checkpoint cho nhóm 3 thành viên
 
