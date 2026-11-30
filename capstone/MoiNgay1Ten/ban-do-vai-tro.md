@@ -4,24 +4,16 @@ TV2 phụ trách cột doanh thu theo kênh. TV3 phụ trách cột dữ liệu 
 
 | | Bảng doanh thu theo kênh | Bảng dữ liệu chuyến đi |
 |---|---|---|
-| Owner (một chức danh) | | |
-| Steward | | |
-| Custodian | | |
-| Consumer | | |
-| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem [trích luật](../../docs/handouts/08-trich-luat-du-lieu-60-2024.md)) | | |
-| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân (xem [trích luật](../../docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md)) | | |
-| Dữ liệu này của ai? | | |
-| Ai được dùng, vào mục đích gì? | | |
-| Thế nào là đúng? | | |
-| Hỏng thì ai sửa, ai ký? | | |
-| Câu nào nhóm chưa trả lời được? | | |
+| Owner (một chức danh) | **Trưởng khối Tài chính** (đề xuất). Chốt định nghĩa doanh thu và quy tắc phân bổ theo kênh vì khối này phụ trách báo cáo. | **Trưởng khối Vận hành** (đề xuất). Chốt chuẩn bản ghi chuyến và phê duyệt cách dùng nội bộ trong phạm vi được CaseCo giao. |
+| Steward | Nhóm Phân tích kinh doanh viết cách tổng hợp. Đề xuất nhóm quản lý phiên bản công thức và đối soát mỗi lần thay đổi. | Đề xuất một chuyên viên nghiệp vụ của Khối Vận hành giữ từ điển trường, kiểm tra chuyến thiếu thông tin và chuyển lỗi về đúng đội. |
+| Custodian | Data Engineering chạy khâu xử lý và vận hành kho. | Data Engineering lưu bảng trong kho. Đội ứng dụng đặt xe vận hành hệ thống ghi dữ liệu nguồn. |
+| Consumer | Ban điều hành và Marketing đọc dashboard. | Hồ sơ ghi nhận Khối Vận hành và nhóm Phân tích sử dụng bảng. Đối tác bảo hiểm mới gửi yêu cầu. |
+| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem [trích luật](../../docs/handouts/08-trich-luat-du-lieu-60-2024.md)) | Theo Điều 3 khoản 13–14, giả định CaseCo có quyền của chủ sở hữu đối với bảng tổng hợp do công ty tạo. Data Engineering thực hiện phần vận hành thuộc chức năng chủ quản. | Áp dụng Điều 3 khoản 12–14 và Điều 15 khoản 4. Đề xuất CaseCo thực hiện quyền quyết định đối với bảng nghiệp vụ, giao bộ phận kỹ thuật vận hành. Hành khách là chủ thể của dữ liệu phản ánh họ. |
+| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân (xem [trích luật](../../docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md)) | Theo Điều 2 khoản 1, cần xét khả năng xác định cá nhân. Giả định dashboard chỉ hiển thị tổng theo ngày và kênh. Cần đánh giá lại nếu có thể truy ngược tới một hành khách. | Theo Điều 2 khoản 5 và 9, hành khách là chủ thể. Theo mô tả CaseCo quyết định cách dùng và trực tiếp vận hành ứng dụng, nhóm xếp CaseCo là bên kiểm soát và xử lý. Vai trò của đối tác còn phụ thuộc mục đích và hợp đồng (khoản 7–10). |
+| Dữ liệu này của ai? | CaseCo lập bảng để theo dõi hoạt động kinh doanh. Khối Tài chính chịu trách nhiệm nội bộ theo phân công đề xuất. | CaseCo quản lý bản ghi nghiệp vụ chuyến. Tên, thông tin liên hệ và lộ trình trong bản ghi phản ánh từng hành khách. |
+| Ai được dùng, vào mục đích gì? | Ban điều hành theo dõi doanh thu để quyết ngân sách. Marketing dùng số tổng hợp theo kênh để phân bổ chi tiêu. | Đề xuất Vận hành tra từng chuyến để xử lý yêu cầu dịch vụ, nhóm Phân tích dùng số liệu tổng hợp để theo dõi hoạt động. Yêu cầu của bảo hiểm đang chờ xem xét mục đích, phạm vi và điều kiện cung cấp theo Điều 15 khoản 2 điểm b của handout 09. |
+| Thế nào là đúng? | Đề xuất kiểm tra mỗi ngày có tối đa một dòng cho mỗi kênh và tổng các kênh khớp tổng giao dịch đủ điều kiện theo cùng phiên bản công thức. Ghi lại ngày và khoản chênh nếu đối soát lệch. | Đề xuất mỗi chuyến hoàn tất có đúng một bản ghi trong kho. Đối chiếu với ứng dụng theo mã chuyến, kiểm tra có điểm đón, điểm trả và giá khớp bản ghi kết thúc chuyến. |
+| Hỏng thì ai sửa, ai ký? | Nhóm Phân tích kinh doanh sửa công thức nếu sai định nghĩa. Data Engineering sửa tác vụ và chạy lại nếu lỗi nạp. Đề xuất Trưởng khối Tài chính ký sau đối soát. | Đề xuất steward xác minh lỗi. Đội ứng dụng sửa lỗi ghi tại nguồn, Data Engineering sửa lỗi nạp và đối chiếu lại. Trưởng khối Vận hành ký kết quả sau kiểm tra. |
+| Câu nào nhóm chưa trả lời được? | Khi khoản hoàn tiền phát sinh sau ngày chốt, doanh thu kênh được điều chỉnh ở ngày giao dịch hay ở ngày hoàn? | Đối tác bảo hiểm cần trường nào cho mục đích cụ thể nào, và CaseCo có bằng chứng gì về sự đồng ý của hành khách hoặc căn cứ pháp luật khác trước khi cấp dữ liệu? |
 
-Trong [hồ sơ CaseCo](../../docs/handouts/01-ho-so-caseco.md#ba-bảng-dữ-liệu-dùng-trong-ngày), TV2 đọc dòng “Bảng doanh thu theo kênh”, TV3 đọc dòng “Bảng dữ liệu chuyến đi”. Ai soạn, ai vận hành, ai sử dụng và hồ sơ còn để ngỏ quyền nào? TV3 đối chiếu Điều 2 khoản 5, 7–10 và Điều 15 khoản 2 trong handout 09: hồ sơ xác nhận đối tác mới xin hay đã được phép dùng dữ liệu? Khi điền mỗi cột, dẫn mục trong hồ sơ làm căn cứ và ghi rõ vai trò nào do nhóm đề xuất. TV2 rà lại cột chuyến đi sau khi TV3 điền. Với mỗi quyền sử dụng, đối chiếu bên dùng và mục đích đã ghi trong hồ sơ. Ở hai dòng pháp lý, ghi điều, khoản của handout 08 hoặc 09 tương ứng. Đưa dữ kiện còn thiếu vào dòng câu hỏi cuối.
-
-### Tự kiểm trước khi nộp
-
-- [ ] Không ô owner nào ghi tên một phòng ban.
-- [ ] Data Engineering không là owner của bảng nào.
-- [ ] Bảng chuyến đi có ghi vai trò theo Luật 91/2025.
-- [ ] Hành khách (chủ thể dữ liệu) không bị ghi là một vai trò quản trị.
-- [ ] Dòng cuối có ít nhất một câu: câu chưa trả lời được là chỗ cần governance.
+Căn cứ cho hai cột là mục “Các bên trong công ty” và hai dòng tương ứng trong [bảng mô tả nguồn và người dùng](../../docs/handouts/01-ho-so-caseco.md#ba-bảng-dữ-liệu-dùng-trong-ngày). Khi rà chéo, TV2 đối chiếu quyền sử dụng dữ liệu chuyến đi, TV3 đối chiếu phạm vi dữ liệu trên dashboard doanh thu.
