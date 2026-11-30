@@ -32,7 +32,7 @@
 
 ### TV2 – Nguyễn Quang Dũng
 
-- **Phần tôi đã đóng góp:** Phụ trách phân tích sự cố, xây dựng timeline, kiểm chứng bằng chứng và kiểm soát chất lượng dữ liệu.
+- **Phần tôi đã đóng góp:** Tôi xây dựng dòng thời gian sự cố Mars Climate Orbiter và đối chiếu các mốc với báo cáo NASA Phase I. Tôi đề xuất thẻ 2 về kiểm tra đơn vị dữ liệu AMD theo đặc tả SIS trước khi đưa vào tính quỹ đạo. Khi rà thẻ 1, tôi ghi nhận cần làm rõ cách hệ thống xác nhận bất thường trước khi tự động mở hồ sơ ISA.
 - **Điều tôi học được:** Dữ liệu cần được kiểm tra theo đúng đặc tả và tiêu chuẩn chất lượng trước khi sử dụng để ra quyết định.
 
 ### TV3 – Nguyễn Tiến Đạt

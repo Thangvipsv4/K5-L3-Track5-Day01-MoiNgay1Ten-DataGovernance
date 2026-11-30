@@ -22,9 +22,9 @@ Báo cáo cho phép ước lượng thời gian từ khi dùng tệp đến khi 
 | Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn |
 |---|---|---|---|
 | Bốn tháng đầu hành trình | Đội dẫn đường chưa sử dụng tệp AMD mặt đất để xác định quỹ đạo. | Đội vận hành dẫn đường | [NASA, tr. 17–18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
-| Trong vòng một tuần sau khi bắt đầu dùng tệp đúng định dạng vào tháng 4/1999 | Xuất hiện dấu hiệu mô hình chưa phù hợp. | Đội vận hành dẫn đường | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
-| Trước khi mất tàu (nguồn không ghi ngày) | Trao đổi về bất thường qua email. Báo cáo không ghi nhận kết quả đóng hồ sơ ISA cho sự việc này. | Đội vận hành dẫn đường | [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
-| 23/9/1999 | Tín hiệu cuối cùng từ tàu được ghi nhận khoảng 09:04:52 UTC. | Trạm thu mặt đất | [NASA, tr. 6](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
+| Trong vòng một tuần sau khi bắt đầu dùng tệp đúng định dạng vào tháng 4/1999 | Đội vận hành nhận thấy dữ liệu trong tệp có dấu hiệu bất thường. | Đội vận hành dẫn đường | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
+| Nguồn không ghi ngày | Đội trao đổi về dữ liệu mâu thuẫn qua email. | Đội vận hành dẫn đường | [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
+| 23/9/1999 | Tín hiệu sóng mang cuối cùng từ tàu được ghi nhận khoảng 09:04:52 UTC. | Trạm thu mặt đất | [NASA, tr. 6](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
 | 10/11/1999 | Công bố báo cáo điều tra giai đoạn I. | Ban điều tra sự cố | [NASA, trang bìa](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=1) |
 
 **Độ trễ phát hiện:** Trong vòng một tuần kể từ khi bắt đầu sử dụng tệp AMD đúng định dạng. Chưa đủ dữ kiện xác định độ trễ tính từ thời điểm lỗi xuất hiện lần đầu.
