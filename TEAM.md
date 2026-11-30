@@ -11,7 +11,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
 | 1 | | | | |
-| 2 | | | | |
+| 2 | | | Steward dữ liệu, phụ trách rủi ro AI | Quản lý nguồn bằng chứng, điều phối rà RACI, phụ trách A1–A3 và timeline, viết thẻ 2 và rà thẻ 1, phụ trách cột doanh thu theo kênh và rà cột dữ liệu chuyến đi, tự chấm theo Rubric và gửi kết quả rà cho TV1. |
 
 ## INDIVIDUAL
 
