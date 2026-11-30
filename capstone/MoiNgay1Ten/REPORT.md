@@ -1,94 +1,92 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Với mỗi kết luận, ghi chi tiết làm căn cứ và số trang in trên báo cáo NASA Phase I được dẫn trong hồ sơ ca. TV2 đối chiếu từng kết luận với nguồn, mỗi bằng chứng chỉ tính điểm một lần theo [Rubric](../../Rubric.md).
+Với mỗi kết luận, ghi chi tiết làm căn cứ và số trang trên báo cáo NASA Phase I. TV2 đối chiếu từng kết luận với nguồn, mỗi bằng chứng chỉ tính điểm một lần theo [Rubric](../../Rubric.md).
 
 - **Nhóm:** MoiNgay1Ten
 - **Thành viên:** TV1, TV2, TV3 (xem [phân công](../../TEAM.md))
 - **Ca được giao:** [Mars Climate Orbiter (NASA, 1999)](../../docs/ho-so-ca/mars-climate-orbiter.md)
 
 > [!TIP]
-> **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
+> Viết theo lối không đổ lỗi (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
 
-## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
+## Tóm tắt cho lãnh đạo
 
-TV1 tổng hợp từ A4–A7 và thẻ được đề cử, dẫn lại nguồn cho con số. Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
-
-- **Kết luận:** Nhóm xác định quyết định còn thiếu là yêu cầu mở hồ sơ ISA, xác minh và xử lý bất thường trước khi tiếp tục dùng dữ liệu (A4).
+- **Kết luận:** Nhóm xác định quyết định còn thiếu là yêu cầu mở hồ sơ ISA, xác minh và xử lý bất thường trước khi tiếp tục dùng dữ liệu.
 - **Con số đáng chú ý nhất:** Trong vòng một tuần kể từ khi đội vận hành bắt đầu dùng tệp AMD đúng định dạng, dấu hiệu sai lệch đã xuất hiện. [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18)
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Đề nghị:** … (TV1 hoàn thiện sau khi so sánh ba thẻ kiểm soát).
 
 ## Dòng thời gian
 
-Báo cáo cho phép ước lượng thời gian từ khi dùng tệp đến khi thấy dấu hiệu sai lệch. Ngày lỗi xuất hiện lần đầu và ngày đóng hồ sơ ISA chưa xác định được từ các đoạn nguồn dưới đây.
+Báo cáo cho phép ước lượng thời gian từ khi dùng tệp đến khi thấy dấu hiệu sai lệch. Ngày lỗi xuất hiện lần đầu và ngày đóng hồ sơ ISA chưa xác định được từ các nguồn dưới đây.
 
-| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng) |
+| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn |
 |---|---|---|---|
 | Bốn tháng đầu hành trình | Đội dẫn đường chưa sử dụng tệp AMD mặt đất để xác định quỹ đạo. | Đội vận hành dẫn đường | [NASA, tr. 17–18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
 | Trong vòng một tuần sau khi bắt đầu dùng tệp đúng định dạng vào tháng 4/1999 | Xuất hiện dấu hiệu mô hình chưa phù hợp. | Đội vận hành dẫn đường | [NASA, tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) |
-| Khi đối chiếu dữ liệu, trước khi mất tàu (nguồn không ghi ngày) | Trao đổi về bất thường qua email. Báo cáo không ghi nhận kết quả đóng hồ sơ ISA cho sự việc này. | Đội vận hành dẫn đường | [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
-| 23/9/1999 | Tín hiệu cuối cùng từ tàu được ghi nhận khoảng 09:04:52 UTC. | Trạm thu mặt đất | [NASA Phase I, tr. 6](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
-| 10/11/1999 | Công bố báo cáo điều tra giai đoạn I. | Ban điều tra sự cố | [NASA Phase I, trang bìa](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=1) |
+| Trước khi mất tàu (nguồn không ghi ngày) | Trao đổi về bất thường qua email. Báo cáo không ghi nhận kết quả đóng hồ sơ ISA cho sự việc này. | Đội vận hành dẫn đường | [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
+| 23/9/1999 | Tín hiệu cuối cùng từ tàu được ghi nhận khoảng 09:04:52 UTC. | Trạm thu mặt đất | [NASA, tr. 6](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
+| 10/11/1999 | Công bố báo cáo điều tra giai đoạn I. | Ban điều tra sự cố | [NASA, trang bìa](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=1) |
+
+**Độ trễ phát hiện:** Trong vòng một tuần kể từ khi bắt đầu sử dụng tệp AMD đúng định dạng. Chưa đủ dữ kiện xác định độ trễ tính từ thời điểm lỗi xuất hiện lần đầu.
 
 ## Phần A · Phiếu mổ xẻ
 
-TV2 đối chiếu A1–A3 với timeline. TV1 dùng A4 để giải thích vì sao chức danh ở A5 có quyền quyết định. TV3 ghi dấu hiệu đo được ở A6 (hoặc giải thích vì sao không khớp kiểu nào). Ở A7, ghi nguồn, đơn vị, khoảng và giả định cho từng ước tính. Nếu thiếu căn cứ, ghi rõ dữ kiện cần tìm.
-
-| # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
+| # | Câu hỏi | Trả lời | Bằng chứng |
 |---|---|---|---|
-| 1 | Tóm tắt sự cố trong một câu | … | … · Đọc [NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6). Tr. 6 và 13: câu nào xác nhận sự kiện và hệ quả? |
-| 2 | Lỗi gì tồn tại? | … | … · Đọc [NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16). Tr. 16, mục 4: đặc tả yêu cầu gì và đầu ra thực tế thế nào? |
-| 3 | Ai đã thấy, khi nào? | … | … · Đọc [NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22). Tr. 22, đoạn có “ISA”, và mục Sự kiện trong hồ sơ ca: nguồn nào xác nhận người thấy, nguồn nào xác nhận thời điểm? |
-| 4 | Quyết định nào đã không được ra? | Quyết định bắt buộc mở hồ sơ ISA, xác minh và xử lý bất thường trước khi tiếp tục sử dụng dữ liệu. | Khi phát hiện dữ liệu mâu thuẫn, nhóm vận hành trao đổi qua email. Báo cáo nêu quy trình ISA chính thức tại chính đoạn mô tả sự việc này. [NASA Phase I, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
-| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | Project Manager (Giám đốc dự án) – Owner, vì chịu trách nhiệm quản lý rủi ro, điều phối các bộ phận và thực thi quy trình ISA. | Đây là chức danh và vai trò nhóm đề xuất. Căn cứ để nhóm xem xét việc phân quyền là mô tả của ban điều tra về phối hợp giữa các bộ phận và việc theo dõi bất thường. [NASA Phase I, tr. 21–22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=21) |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … · Đọc [NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16). Tr. 16 và 22: hai đại lượng nào có thể đối chiếu trước sự cố? Dấu hiệu đó hỗ trợ cách phân loại của nhóm thế nào? |
-| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … · Đọc [NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6). Tr. 6, mục tiêu nhiệm vụ, và tr. 13, diễn biến: nguồn xác nhận hệ quả nào? Với mỗi loại chi phí, cần thêm tham số nào để ước tính? |
+| 1 | Tóm tắt sự cố trong một câu | … | … [NASA, tr. 6 và 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
+| 2 | Lỗi gì tồn tại? | … | … [NASA, tr. 16](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16) |
+| 3 | Ai đã thấy, khi nào? | … | … [NASA, tr. 18 và 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
+| 4 | Quyết định nào đã không được ra? | Quyết định bắt buộc mở hồ sơ ISA, xác minh và xử lý bất thường trước khi tiếp tục sử dụng dữ liệu. | Khi phát hiện dữ liệu mâu thuẫn, nhóm vận hành trao đổi qua email. Báo cáo nêu quy trình ISA chính thức tại đoạn mô tả sự việc này. [NASA, tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22) |
+| 5 | Vai trò nào lẽ ra phải ra quyết định đó? Ghi một chức danh và lý do. | Project Manager (Giám đốc dự án) – Owner, vì chịu trách nhiệm quản lý rủi ro, điều phối các bộ phận và thực thi quy trình ISA. | Chức danh và vai trò do nhóm đề xuất dựa trên mô tả về phối hợp giữa các bộ phận và theo dõi bất thường. [NASA, tr. 21–22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=21) |
+| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … [NASA, tr. 16 và 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16) |
+| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ. Ước đoán ghi khoảng và giả định. | … | … [NASA, tr. 6 và 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6) |
 
 ## Phần B · Thẻ kiểm soát
 
-Mỗi thành viên viết thẻ cùng số với mình. Đọc lại A4–A7 và handout 05, Phần B: thẻ tác động vào bước nào trong timeline và bằng chứng nào cho thấy cần đặt nó ở đó? Từng thẻ cần trả lời bốn câu: điều kiện nào kích hoạt, đúng một chức danh nào ký, hệ thống tự chạy bước gì, và người rà soát có thể tìm thấy bản ghi nào? So chi phí mỗi lần × số lần chạy với xác suất × thiệt hại trong cùng kỳ, ghi nguồn và giả định.
+Mỗi thẻ phải có ngưỡng kiểm tra được, một chức danh ký, cách tự động hóa và bằng chứng lưu lại. Chi phí và rủi ro được so sánh trên cùng kỳ và đơn vị tiền tệ.
 
-### Thẻ 1
-
-| Mục | Nội dung |
-|---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
-
-### Thẻ 2
+### Thẻ 1 – TV1
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Kiểm soát và xử lý bất thường theo quy trình ISA. |
+| Đặt ở đâu | Bước kiểm tra dữ liệu trước khi sử dụng để xác định quỹ đạo. |
+| Ngưỡng hoặc điều kiện | Khi phát hiện ít nhất một sai lệch vượt dung sai cho phép, bắt buộc mở hồ sơ ISA và tạm dừng sử dụng dữ liệu liên quan. |
+| Người ký (một chức danh) | Project Manager (Giám đốc dự án). |
+| Tự động thế nào | Hệ thống tự động phát hiện sai lệch, tạo hồ sơ ISA, gửi cảnh báo và chặn dữ liệu liên quan cho đến khi được phê duyệt. |
+| Bằng chứng để lại | Nhật ký sai lệch, mã hồ sơ ISA, thời điểm phát hiện, kết quả xử lý và bản ghi phê duyệt. |
+| Đáng làm không | Giả định trong một nhiệm vụ có 100 lần kiểm tra, chi phí 50 USD/lần: 50 × 100 = 5.000 USD. Rủi ro kỳ vọng: 1% × 1.000.000 = 10.000 USD. Kiểm soát đáng xem xét nếu ngăn được phần lớn thiệt hại kỳ vọng. |
 
-### Thẻ 3
+### Thẻ 2 – TV2
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Kiểm tra đơn vị dữ liệu theo đặc tả giao tiếp SIS. |
+| Đặt ở đâu | Bước tiếp nhận dữ liệu AMD trước khi đưa vào hệ thống tính toán quỹ đạo. |
+| Ngưỡng hoặc điều kiện | 100% dữ liệu xung lực phải đúng đơn vị N·s; phát hiện một trường sai đơn vị hoặc không xác định được đơn vị thì từ chối tiếp nhận. |
+| Người ký (một chức danh) | Navigation Team Lead (Trưởng nhóm dẫn đường). |
+| Tự động thế nào | Kiểm tra đơn vị và đối chiếu giá trị với dữ liệu thử chuẩn; tự động chặn tệp không đạt và gửi cảnh báo. |
+| Bằng chứng để lại | Nhật ký kiểm tra, mã tệp, kết quả đối chiếu, lỗi phát hiện và bản ghi phê duyệt. |
+| Đáng làm không | Giả định 100 lần kiểm tra/nhiệm vụ, chi phí 20 USD/lần: 20 × 100 = 2.000 USD. Rủi ro kỳ vọng: 1% × 1.000.000 = 10.000 USD. Đáng xem xét nếu kiểm soát ngăn được lỗi sai đơn vị. |
+
+### Thẻ 3 – TV3
+
+| Mục | Nội dung |
+|---|---|
+| Tên kiểm soát | Đối chiếu độc lập kết quả xác định quỹ đạo. |
+| Đặt ở đâu | Bước xác minh kết quả tính toán trước khi phê duyệt điều chỉnh quỹ đạo. |
+| Ngưỡng hoặc điều kiện | Giả định sai lệch giữa hai kết quả tính toán vượt 1% thì phải mở hồ sơ bất thường và tạm dừng phê duyệt. |
+| Người ký (một chức danh) | Chief Engineer (Kỹ sư trưởng). |
+| Tự động thế nào | Hệ thống chạy hai phép tính độc lập, so sánh kết quả, cảnh báo và chặn phê duyệt khi vượt ngưỡng. |
+| Bằng chứng để lại | Kết quả hai phép tính, tỷ lệ sai lệch, nhật ký cảnh báo và bản ghi phê duyệt xử lý. |
+| Đáng làm không | Giả định 100 lần kiểm tra/nhiệm vụ, chi phí 80 USD/lần: 80 × 100 = 8.000 USD. Rủi ro kỳ vọng: 1% × 1.000.000 = 10.000 USD. Đáng xem xét nếu mức giảm rủi ro đủ bù chi phí. |
 
 ## Đề xuất của nhóm
 
-TV1 đối chiếu dòng “Đáng làm không” của cả ba thẻ. Giả định nào quyết định lựa chọn của nhóm? Ai có quyền phê duyệt và hạn nào do nhóm đề xuất? Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
+Nhóm lựa chọn kiểm soát có chi phí thấp nhất mà vẫn ngăn được sự cố, dựa trên kết quả đánh giá của ba thẻ kiểm soát.
 
-…
+**Kiểm soát được đề cử và lý do:** Thẻ 2 – Kiểm tra đơn vị dữ liệu theo đặc tả giao tiếp SIS. Với chi phí giả định 2.000 USD/nhiệm vụ, thấp hơn thẻ 1 (5.000 USD) và thẻ 3 (8.000 USD), kiểm soát này có khả năng ngăn trực tiếp lỗi sai đơn vị dữ liệu trước khi đưa vào hệ thống tính toán quỹ đạo.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Triển khai và kiểm thử cơ chế kiểm tra đơn vị dữ liệu tự động theo đặc tả SIS. | Navigation Team Lead (Trưởng nhóm dẫn đường) | Trước khi đưa dữ liệu AMD vào vận hành chính thức | Cao |
